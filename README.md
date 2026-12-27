@@ -2,9 +2,18 @@
 
 Public files for the **Spawn of the Pack** community and its bots: hosted pages, images, and the downloads and update files for **Pack Monitor**.
 
-## Warden Lite
+## Legal pages
 
-- [Terms of Service](warden-lite-tos.html) for Warden Lite.
+| | Terms of Service | Privacy Policy |
+|---|---|---|
+| **Spawn of the Pack Bot** | [tos.html](tos.html) | [privacy.html](privacy.html) |
+| **Warden Lite** | [warden-lite-tos.html](warden-lite-tos.html) | [warden-lite-privacy.html](warden-lite-privacy.html) |
+
+## Spawn Radio
+
+| Banner | Icon |
+|---|---|
+| <img src="Spawn%20of%20the%20Pack%20Radio%20Banner.png" alt="Spawn Radio banner" height="120"> | <img src="Spawn%20of%20the%20Pack%20Radio%20Icon.png" alt="Spawn Radio icon" height="120"> |
 
 ## Pack Monitor
 
