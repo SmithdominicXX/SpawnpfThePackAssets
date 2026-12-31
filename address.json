@@ -1,6 +1,6 @@
 {
-  "monitor": "https://crystal-purse-wage-displayed.trycloudflare.com",
-  "at": 1798315214739,
-  "sig": "980504305fb7d2d0f0b7f04376ebb4fe11441e0dcb78e2390c5dc213d0a4068c8f0d2731da5a1ad88f596c3910bfafdcf6a0b139f0e8ad83925f2aa53c51dc05",
+  "monitor": "",
+  "at": 1798759589104,
+  "sig": "e76beff5a1c29a75db015d644638d1e3240f55c6f7682cc211536ee2326dc4dc2796af5553865715ff7312bddd906e345f7cbd67190f8e7be95921eacb66ca09",
   "pub": "b2b014b8c98e04fb2ba38d71abbf98d2c2283d116f11fab60a0e468ff2d0a95b"
 }
